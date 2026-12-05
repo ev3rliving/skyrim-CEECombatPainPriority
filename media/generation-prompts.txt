@@ -1,0 +1,7 @@
+Created using the built-in image generation tool.
+
+GALLERY PROMPT
+Use case: precise-object-edit. Asset type: Nexus Mods gallery image for Conditional Expressions Extended - Combat Pain Priority Patch. Clean up the supplied puppy photograph: remove the repeated BIGSTOCK text, diagonal watermark lines and black footer, reconstructing natural fur, towel and background. Preserve this exact wet golden-brown puppy, sad upward-looking eyes, facial expression, pose, white towel and neutral gray photographic backdrop. Subtle clarity and tonal cleanup, realistic fine fur, no overprocessing. Reframe/outpaint to a 1920x1080 landscape gallery image with the full head and towel visible, retaining the puppy on the right and natural neutral space on the left. No added text, logos, borders or objects.
+
+HEADER PROMPT
+Use case: precise-object-edit. Asset type: extra-wide Nexus Mods header banner. Adapt the supplied cleaned puppy photograph into an extra-wide 1300x372 banner (aspect ratio 3.495:1). Preserve the same wet golden-brown puppy's identity, sad eyes looking upward left, natural wet fur, white towel, neutral gray studio background, realistic photographic style. Fit the puppy's complete head including the crown, eyes, muzzle and chin within the short banner height, at the right-hand side with a small margin; towel can be cropped below. Extend the soft gray background across the left two-thirds. This is an image-only header: NO title, lettering, logos, watermarks, borders or extra objects. Maintain natural photographic texture and subdued colors.

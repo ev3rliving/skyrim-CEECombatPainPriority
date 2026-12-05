@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.psc -text
+*.md text eol=lf
+*.pex binary
+*.esp binary
+*.zip binary
+*.png binary
+/package/README.md -text

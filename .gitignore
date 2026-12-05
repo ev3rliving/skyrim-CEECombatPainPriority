@@ -1,0 +1,6 @@
+/archive/
+/baseline/
+/build/
+/verified/
+__pycache__/
+*.pyc
