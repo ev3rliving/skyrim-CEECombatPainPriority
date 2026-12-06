@@ -1,52 +1,54 @@
-# Conditional Expressions Extended - Combat Pain Priority 1.1.1
+# Conditional Expressions Extended - Combat Pain Priority 1.1.2
 
-Keeps pain expressions active below 50% health and gives them priority over
-combat expressions while CEE's pain option is enabled. Pain starts immediately
-and refreshes every three seconds without resetting between phases.
+Keeps pain expressions active below 50% health, both in and out of combat,
+while CEE's pain option is enabled. Pain takes priority over combat anger and
+cold expressions. It starts immediately and refreshes every three seconds
+without resetting between phases.
 
 ## Requirements
 
-Conditional Expressions Extended 2.3.0 and its own requirements.
-Neither Death Expressions DX nor our CEE - Death Expressions DX Compatibility
-patch is required. No Death Alternative dependency or verbose-fix dependency.
+Conditional Expressions Extended 2.3.0 and its requirements.
+Death Expressions DX, the CEE/DX compatibility patch, Death Alternative, and
+the separate verbose-notification fix are not required.
 
-## Installation
+## Installation and updating
 
-Install this ZIP as a separate mod with your mod manager. Place it after CEE
-and allow its plugin and two scripts to overwrite CEE's copies. Disable older
-Combat Pain Priority releases. The included Conditional Expressions.esp replaces
-CEE's plugin in its existing slot; do not rename it or load both copies.
+1. Close Skyrim and install this ZIP as a separate mod using your mod manager.
+2. Place it after CEE so its plugin and all three scripts win file conflicts.
+3. Disable older Combat Pain Priority versions, including 1.1.2-test1. This is
+   a complete package; no earlier Combat Pain Priority release is needed.
+4. Keep Conditional Expressions.esp enabled. The included file replaces CEE's
+   plugin in its existing slot; do not rename it or load both copies.
+5. Restart Skyrim. When updating, use a save made alive, at or above 50% health,
+   without an active cold/pain effect where possible. Suspended script stacks
+   stored in saves can continue old code until those instances finish.
 
 If using the optional CEE - Death Expressions DX Compatibility patch, place
-Combat Pain Priority after it so this release's AngryScript wins conflicts.
-Its utility scripts can remain installed for their broader death protections.
+Combat Pain Priority after it. Its utility scripts can remain enabled for
+broader death protections. This package does not include or change JSON presets.
 
-Begin testing from a save made alive, at or above 50% health, without an active
-pain effect. Existing suspended script stacks may retain older behavior.
+## Changes in 1.1.2
 
-## Changes in 1.1.1
-
-- Removed calls to the compatibility patch's custom CanWriteFace function.
-- Added local live-player checks before combat expression writes, phonemes,
-  and combat cleanup, including after waits.
-- Compiled using interfaces generated from the downloaded CEE 2.3.0 sources.
-- Rebuilt the plugin from the downloaded CEE 2.3.0 plugin; only the pain and
-  anger effect condition lists are changed.
-- Preserved 1.1.0's continuous pain behavior and existing expression presets.
+- Prevents cold expressions and their delayed cleanup from overwriting pain or
+  resetting the face to neutral while pain is enabled and health is below 50%.
+- Checks priority before cold facial writes, including after waits in chatter
+  and the outro. Cold cleanup preserves pain's expression label and busy flags.
+- Retains 1.1.1's standalone combat checks and continuous pain behavior.
+- Gameplay files are byte-identical to the successfully tested 1.1.2-test1.
 
 ## Validation and limits
 
-Both scripts compiled with zero errors or warnings. Automated validation passed
-28 plugin-condition cases, 24 compiled combat scenarios, and 35 compiled pain
-lifecycle scenarios. Existing script function signatures are retained; compiled
-scripts contain no CanWriteFace reference. These checks do not simulate Skyrim's
-renderer or scheduler. In-game validation is pending.
+108 automated scenarios passed: 28 plugin-condition cases, 24 compiled combat
+scenarios, 35 compiled pain lifecycle scenarios, and 21 compiled cold-handoff
+scenarios. The cold script compiled with zero errors or warnings. The user
+confirmed in-game that the pain-to-neutral flashing was resolved.
 
-Test low-health combat, healing through 50%, disabling pain, and death with CEE
-alone. Other mods or native facial blends can still overwrite expressions.
-This release does not provide the optional DX patch's utility-level protection
-against facial changes during delayed utility calls. Other CEE versions and
-mods replacing the same plugin/scripts require review.
+The plugin, pain script and combat script are unchanged from 1.1.1. Original
+cold-script function signatures are retained; no custom CanWriteFace dependency
+is introduced. Tests do not simulate Skyrim's renderer, scheduler or saved VM.
+Other facial mods can still overwrite expressions. Other CEE versions and mods
+replacing the same plugin/scripts require compatibility review. This does not
+include the optional DX patch's utility-level protection during delayed calls.
 
 ## Credits
 
@@ -58,10 +60,10 @@ Code and documentation developed with assistance from Codex.
 ## Repository layout
 
 - `package/`: mod-manager layout, compiled scripts and editable Papyrus sources.
-- `Conditional-Expressions-Extended-Combat-Pain-Priority-1.1.1.zip`: existing release archive.
+- `Conditional-Expressions-Extended-Combat-Pain-Priority-1.1.2.zip`: existing release archive.
 - `tools/`: self-contained plugin parser and mocked PEX execution helpers.
 - `media/`: Nexus header, gallery image and generation prompts.
-- `release-hashes.json`: SHA-256 hashes of the unchanged 1.1.1 package.
+- `release-hashes.json`: SHA-256 hashes of the 1.1.2 package.
 
 All future development stays in this repository. Version numbers belong in ZIP
 filenames and Git tags. Local `archive/` preserves the previous workspace and is
@@ -78,10 +80,11 @@ headers in `build/headers/`; these dependency files are not distributed here.
 python build.py --compiler "path/to/PapyrusCompiler.exe" --flags "path/to/TESV_Papyrus_Flags.flg"
 python verify_combat.py
 python verify_pain.py
+python verify_cold.py
 ```
 
 The build regenerates CEE compile interfaces from the baseline sources, compiles
-the two patch scripts, and patches the baseline plugin's effect conditions.
+the three patch scripts, and patches the baseline plugin's effect conditions.
 The checks execute compiled bytecode with mocked native calls and compare plugin
 records against the baseline. They do not require other local project folders.
 They do not replace in-game testing. Rebuilding does not automatically refresh

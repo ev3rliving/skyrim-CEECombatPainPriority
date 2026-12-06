@@ -1,8 +1,10 @@
 {
   "Conditional Expressions.esp": "4010d003cf19a00fba7cea9ebbd041314992ab59b303fa77a3e3a2af04d9d19d",
-  "README.md": "c3ceae9a47a09ed27e9d0a3e3e6de1660f0121aa530eca9955f12a584fe78b3a",
+  "README.md": "d95ad5481f128a82ff47525defd21b725d451608ccff80d327a7c31632d74424",
   "Scripts/CondiExp_AngryScript.pex": "1d203e5d989b0207b41ed761bf3ca164669d9c9b8c9e1405f860ccb6c9638b1d",
+  "Scripts/CondiExp_Cold_Script.pex": "4733429f6182b75ea625d1087237920879d9bb836322e9bfc4c0626e120c51c8",
   "Scripts/CondiExp_PainScript.pex": "6f78f692c4a4811a34d1d19d3fdabe86d4cbddc732250606a6e0a17e4c7265ec",
   "Source/Scripts/CondiExp_AngryScript.psc": "c088635349aff96e7c258ee445f0def658c4c99224fa050c221f4f1d43bee828",
+  "Source/Scripts/CondiExp_Cold_Script.psc": "ef573a7acc150f70e94b51915e978fd2d91e37f012547e4666c1edafba71e014",
   "Source/Scripts/CondiExp_PainScript.psc": "8fddc891072dc20d09f95e6c539b7a5d4761cc818acb194078f530a800e2b064"
 }
