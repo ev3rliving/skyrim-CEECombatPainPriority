@@ -50,6 +50,15 @@ Other facial mods can still overwrite expressions. Other CEE versions and mods
 replacing the same plugin/scripts require compatibility review. This does not
 include the optional DX patch's utility-level protection during delayed calls.
 
+
+## License
+
+Licensed under GNU GPL version 3 (GPL-3.0-only). See [LICENSE](LICENSE) and
+[NOTICE.md](NOTICE.md) for upstream attribution and modification notices.
+Source and redistribution information: [SOURCE.md](SOURCE.md).
+The software is provided without warranty. Promotional images in `media/`
+are excluded from this software license.
+
 ## Credits
 
 jayserpa — Conditional Expressions - Subtle Face Animations.

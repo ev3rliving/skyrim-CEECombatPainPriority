@@ -1,3 +1,7 @@
+; SPDX-License-Identifier: GPL-3.0-only
+; Modified for Combat Pain Priority by ev3rliving; based on CEE by crajj
+; and Conditional Expressions by jayserpa. See NOTICE.md and LICENSE.
+; Modified version: 1.1.2; licensing notices added 2026-12-06.
 Scriptname CondiExp_PainScript extends ActiveMagicEffect
 import CondiExp_util
 import CondiExp_log

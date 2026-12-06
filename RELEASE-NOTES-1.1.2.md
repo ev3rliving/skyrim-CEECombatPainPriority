@@ -12,3 +12,10 @@ Promoted from the user-tested 1.1.2-test1 without gameplay-file changes.
 108 automated scenarios passed. Saved active cold-script stacks may temporarily
 continue their old code; restart Skyrim and prefer a save without active
 cold/pain effects when updating.
+
+## Licensing correction — 2026-12-06
+
+Added GPLv3 LICENSE, attribution/modification notices and matching source archive.
+Compiled scripts and ESP are unchanged. Use the corrected 1.1.2 ZIP and upload
+the companion source ZIP alongside it. The original v1.1.2 tag is retained;
+corrected packaging is tagged v1.1.2-license1.

@@ -1,10 +1,13 @@
 {
   "Conditional Expressions.esp": "4010d003cf19a00fba7cea9ebbd041314992ab59b303fa77a3e3a2af04d9d19d",
-  "README.md": "d95ad5481f128a82ff47525defd21b725d451608ccff80d327a7c31632d74424",
+  "LICENSE": "8b1ba204bb69a0ade2bfcf65ef294a920f6bb361b317dba43c7ef29d96332b9b",
+  "NOTICE.md": "5fc30644a70e7cdc51bb01311de6e0e7ff5e7bb83ecd5ee36a0283347df0bffe",
+  "README.md": "08c98f48051e94f7241469a09a3911527b36310a7cf61e2bb2b2331c20f5f1d4",
   "Scripts/CondiExp_AngryScript.pex": "1d203e5d989b0207b41ed761bf3ca164669d9c9b8c9e1405f860ccb6c9638b1d",
   "Scripts/CondiExp_Cold_Script.pex": "4733429f6182b75ea625d1087237920879d9bb836322e9bfc4c0626e120c51c8",
   "Scripts/CondiExp_PainScript.pex": "6f78f692c4a4811a34d1d19d3fdabe86d4cbddc732250606a6e0a17e4c7265ec",
-  "Source/Scripts/CondiExp_AngryScript.psc": "c088635349aff96e7c258ee445f0def658c4c99224fa050c221f4f1d43bee828",
-  "Source/Scripts/CondiExp_Cold_Script.psc": "ef573a7acc150f70e94b51915e978fd2d91e37f012547e4666c1edafba71e014",
-  "Source/Scripts/CondiExp_PainScript.psc": "8fddc891072dc20d09f95e6c539b7a5d4761cc818acb194078f530a800e2b064"
+  "Source/Scripts/CondiExp_AngryScript.psc": "75f9a82b9320ccce68d7f0fc20502d68b75eb3dda19b1ab7b7cf0fe49546dfb5",
+  "Source/Scripts/CondiExp_Cold_Script.psc": "10186f5e74e5c6855b6be0af708ba2806dc901a729a648a0caa8053bd749a489",
+  "Source/Scripts/CondiExp_PainScript.psc": "d0c5461124a3ae93aba0e142b92e7680d1e41f33a3e9fa46beefe0775bb3a751",
+  "SOURCE.md": "ad86a6600580e462cf66e9e7febfbc4a3c5a3ac1ac77cd16b581dfabb444a634"
 }
